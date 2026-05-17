@@ -1,0 +1,12 @@
+{
+    "name": "LS_tfl",
+    "properties": {
+        "annotations": [],
+        "type": "RestService",
+        "typeProperties": {
+            "url": "https://api.tfl.gov.uk",
+            "enableServerCertificateValidation": true,
+            "authenticationType": "Anonymous"
+        }
+    }
+}
